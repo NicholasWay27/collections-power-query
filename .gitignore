@@ -1,0 +1,16 @@
+~$*
+*.tmp
+*.xml
+*.csv
+*.xlsm
+*.xlsb
+*.xlsx
+!Collections.xlsx
+*.zip
+.env*
+*.key
+*.pem
+__pycache__/
+.venv/
+.ruff_cache/
+private/
